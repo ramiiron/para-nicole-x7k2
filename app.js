@@ -3,6 +3,7 @@
 /* ---------- Navegación entre pantallas ---------- */
 const screens = document.querySelectorAll(".screen");
 function goTo(id) {
+  if (!document.getElementById(id)) return;
   screens.forEach(s => s.classList.toggle("active", s.id === id));
 }
 
