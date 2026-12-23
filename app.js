@@ -196,16 +196,9 @@ document.getElementById("candle").addEventListener("click", () => {
     document.getElementById("btn-candle-next").classList.remove("hidden");
   }, 900);
 });
-document.getElementById("btn-candle-next").addEventListener("click", () => {
-  goTo("s-reveal");
-  setTimeout(() => burstCenter(90), 450);
-  chime();
-});
+document.getElementById("btn-candle-next").addEventListener("click", () => goTo("s-envelope"));
 
-/* ---------- 5. Regalo revelado ---------- */
-document.getElementById("btn-reveal-next").addEventListener("click", () => goTo("s-envelope"));
-
-/* ---------- 6. Sobre y carta ---------- */
+/* ---------- 5. Sobre y carta ---------- */
 const envelope = document.getElementById("envelope");
 let envelopeOpened = false;
 envelope.addEventListener("click", () => {
@@ -219,7 +212,7 @@ envelope.addEventListener("click", () => {
   }, 1500);
 });
 
-/* ---------- 7. Repetir ---------- */
+/* ---------- 6. Repetir ---------- */
 document.getElementById("btn-replay").addEventListener("click", () => {
   giftOpened = false;
   gift.classList.remove("opening");
