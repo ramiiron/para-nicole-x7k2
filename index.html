@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Para Nicole</title>
+<meta name="theme-color" content="#fdf3ec">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Great+Vibes&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<canvas id="confetti"></canvas>
+<div id="petals" aria-hidden="true"></div>
+
+<main id="stage">
+
+  <!-- 1. El regalo -->
+  <section class="screen active" id="s-gift">
+    <p class="kicker fade-in">algo especial, para ti</p>
+    <h1 class="title fade-in d1">Para Nicole</h1>
+    <button class="gift" id="gift" aria-label="Abrir el regalo">
+      <span class="gift-glow"></span>
+      <span class="gift-lid">
+        <span class="bow bow-left"></span>
+        <span class="bow bow-right"></span>
+        <span class="bow-knot"></span>
+      </span>
+      <span class="gift-body">
+        <span class="ribbon-v"></span>
+      </span>
+      <span class="gift-shadow"></span>
+    </button>
+    <p class="hint pulse">Toca el regalo</p>
+  </section>
+
+  <!-- 2. Feliz cumpleaños + pregunta -->
+  <section class="screen" id="s-hello">
+    <p class="kicker">pide un deseo…</p>
+    <h2 class="script-big">¡Feliz cumpleaños,<br>Nicole!</h2>
+    <div class="gold-line"></div>
+    <p class="question">¿Quieres ver lo que preparamos para ti?</p>
+    <div class="btn-row">
+      <button class="btn btn-primary" id="btn-yes">Sí</button>
+      <button class="btn btn-ghost" id="btn-no">No</button>
+    </div>
+  </section>
+
+  <!-- 3. Globos -->
+  <section class="screen" id="s-balloons">
+    <p class="kicker">un mensaje escondido</p>
+    <h2 class="title small">Revienta los 4 globos</h2>
+    <div class="balloon-grid" id="balloon-grid">
+      <div class="balloon-slot"><button class="balloon b1" data-word="Te" aria-label="Globo 1"></button><span class="balloon-word"></span></div>
+      <div class="balloon-slot"><button class="balloon b2" data-word="amamos" aria-label="Globo 2"></button><span class="balloon-word"></span></div>
+      <div class="balloon-slot"><button class="balloon b3" data-word="mucho," aria-label="Globo 3"></button><span class="balloon-word"></span></div>
+      <div class="balloon-slot"><button class="balloon b4" data-word="mamá" aria-label="Globo 4"></button><span class="balloon-word"></span></div>
+    </div>
+    <button class="btn btn-primary hidden" id="btn-balloons-next">Seguir</button>
+  </section>
+
+  <!-- 4. La vela -->
+  <section class="screen" id="s-candle">
+    <p class="kicker">cierra los ojos</p>
+    <h2 class="title small">Pide un deseo, Nicole</h2>
+    <button class="candle-wrap" id="candle" aria-label="Soplar la vela">
+      <span class="flame" id="flame"></span>
+      <span class="smoke" id="smoke"></span>
+      <span class="wick"></span>
+      <span class="candle-body"></span>
+      <span class="candle-plate"></span>
+    </button>
+    <p class="hint" id="candle-hint">Toca la vela para soplarla</p>
+    <button class="btn btn-primary hidden" id="btn-candle-next">Seguir</button>
+  </section>
+
+  <!-- 5. El regalo revelado -->
+  <section class="screen" id="s-reveal">
+    <p class="kicker">y tu regalo es…</p>
+    <div class="polaroids">
+      <figure class="polaroid p-left">
+        <img src="img/reloj1.webp" alt="Reloj Garmin Lily 2">
+        <figcaption>para ti</figcaption>
+      </figure>
+      <figure class="polaroid p-right">
+        <img src="img/reloj2.webp" alt="Reloj Garmin Lily 2, vista frontal">
+        <figcaption>con amor</figcaption>
+      </figure>
+    </div>
+    <p class="gift-name">Garmin Lily 2</p>
+    <button class="btn btn-primary" id="btn-reveal-next">Seguir</button>
+  </section>
+
+  <!-- 6. Sobre -->
+  <section class="screen" id="s-envelope">
+    <p class="kicker">de nuestro corazón</p>
+    <h2 class="title small">Un mensaje para ti</h2>
+    <button class="envelope" id="envelope" aria-label="Abrir el sobre">
+      <span class="env-letter"></span>
+      <span class="env-body"></span>
+      <span class="env-flap"></span>
+      <span class="env-seal">N</span>
+    </button>
+    <p class="hint pulse">Toca para abrir</p>
+  </section>
+
+  <!-- 7. La carta -->
+  <section class="screen" id="s-letter">
+    <article class="letter">
+      <p class="letter-date">23 de diciembre</p>
+      <h2 class="script-med">Feliz cumpleaños, mi amor</h2>
+      <p>Hoy celebramos a la mejor mamá y a la mejor compañera. Gracias por tu amor, tu paciencia y por hacer de nuestra casa un hogar.</p>
+      <p>Este reloj es para ti, para que te cuides un poquito como nos cuidas a nosotros todos los días.</p>
+      <p>Te amamos hoy y siempre.</p>
+      <p class="signature">Ramiro, Isidora y Gabriel</p>
+    </article>
+    <button class="btn btn-ghost" id="btn-replay">Ver de nuevo</button>
+  </section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
